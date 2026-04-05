@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Action Now - Home</title>
+    <!-- Link to Global CSS shared by all pages -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero-banner {
+            background: linear-gradient(rgba(26, 86, 50, 0.85), rgba(26, 86, 50, 0.7)),
+                        url('images/climate-hero.jpg') center/cover no-repeat;
+            color: #ffffff;
+            text-align: center;
+            padding: 4rem 2rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+        }
+
+        .hero-banner h1 {
+            color: #ffffff;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero-banner p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.15rem;
+            max-width: 700px;
+            margin: 0 auto 1.5rem;
+        }
+
+        /* Rule 2: Interactive gallery grid for content page links */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.2rem;
+            margin: 2rem 0;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            height: 220px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease, filter 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+            filter: brightness(0.7);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            color: #ffffff;
+            padding: 1.5rem 1rem 1rem;
+            transform: translateY(30%);
+            transition: transform 0.4s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-overlay h3 {
+            color: #ffffff;
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .gallery-overlay p {
+            color: rgba(255,255,255,0.85);
+            font-size: 0.85rem;
+            margin: 0;
+        }
+        .highlights {
+            list-style: none;
+            padding: 0;
+        }
+
+        .highlights li {
+            padding: 0.4rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .highlights li::before {
+            content: '🌱';
+            position: absolute;
+            left: 0;
+        }
+
+        .home-section {
+            margin-bottom: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-top">
+            <div class="logo">
+                <!-- Logo image with alt text for accessibility -->
+                <img src="images/logo.png" alt="Climate Action Now Logo - A green leaf symbol">
+                <div>
+                    <div class="site-title">Climate Action Now</div>
+                    <div class="site-tagline">SDG 13 — Act Today for a Better Tomorrow</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <ul>
+                <li><a href="home.html" class="active">Home</a></li>
+                <li><a href="ais.html">Impact Simulator</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="profile.html">User Profile</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT - Home Page specific content -->
+    <main>
+        <!-- Hero Banner Section -->
+        <section class="hero-banner">
+            <h1>Take Climate Action Today</h1>
+            <p>Every action counts. Discover how you — as a student, a citizen, and a future leader — can make a real difference in the fight against climate change.</p>
+            <a href="ais.html" class="btn btn-secondary">Try the Impact Simulator</a>
+        </section>
+
+        <!-- Mission and Goal Promotion Cards (at least 3 required) -->
+        <section class="home-section">
+            <h2 class="section-title">Why Climate Action Matters</h2>
+            <div class="card-container">
+
+                <!-- Card 1: Why SDG 13 Matters -->
+                <div class="card">
+                    <img src="images/card-why.jpg" alt="Melting ice caps showing the urgency of climate change">
+                    <h3>The Urgency Is Real</h3>
+                    <p>Climate change affects every community on Earth. Rising temperatures, extreme weather events, and shifting seasons impact food security, health, and livelihoods. As students, we are the generation that will live with the consequences — and the generation that can drive the most change.</p>
+                    <ul class="highlights">
+                        <li>Reduce your personal carbon footprint through daily choices</li>
+                        <li>Advocate for sustainable policies at your university</li>
+                        <li>Educate others about the science behind climate change</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Who It's For -->
+                <div class="card">
+                    <img src="images/card-who.jpg" alt="Diverse group of students working together on sustainability project">
+                    <h3>Built for Students &amp; Communities</h3>
+                    <p>This website is designed for university students, local communities, and anyone who wants to take meaningful action. Whether you are studying in London or connecting online, you can contribute to a more sustainable future right from where you are.</p>
+                    <ul class="highlights">
+                        <li>Switch to renewable energy where possible</li>
+                        <li>Support local environmental organisations</li>
+                        <li>Practice sustainable consumption and reduce waste</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Outcomes -->
+                <div class="card">
+                    <img src="images/card-outcomes.jpg" alt="Thriving green city with clean energy and trees">
+                    <h3>What If We All Acted?</h3>
+                    <p>Imagine if every student at every university took even one sustainable action per week. The collective impact would be enormous. Small changes in transport, diet, energy use, and consumption add up to transformational change across communities and countries.</p>
+                    <ul class="highlights">
+                        <li>Cleaner air and healthier communities worldwide</li>
+                        <li>Reduced greenhouse gas emissions year on year</li>
+                        <li>A sustainable economy benefiting future generations</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section">
+            <h2 class="section-title">Explore Our Topics</h2>
+            <p class="text-center">Click on any topic below to learn more about how you can contribute to climate action.</p>
+            <div class="gallery-grid">
+
+                <!-- Gallery Item 1 - Student 1's Content Page -->
+                <a href="content_ST1.html" class="gallery-item">
+                    <img src="images/topic-energy.jpg" alt="Solar panels and wind turbines representing renewable energy">
+                    <div class="gallery-overlay">
+                        <h3>Renewable Energy</h3>
+                        <p>How clean energy powers a sustainable future</p>
+                    </div>
+                </a>
+
+                <!-- Gallery Item 2 - Student 2's Content Page -->
+                <a href="content_ST2.html" class="gallery-item">
+                    <img src="images/topic-transport.jpg" alt="Bicycle and public transport promoting green mobility">
+                    <div class="gallery-overlay">
+                        <h3>Green Transport</h3>
+                        <p>Sustainable ways to get around your city</p>
+                    </div>
+                </a>
+
+                <!-- Gallery Item 3 - Student 3's Content Page -->
+                <a href="content_ST3.html" class="gallery-item">
+                    <img src="images/topic-waste.jpg" alt="Recycling bins and composting for waste reduction">
+                    <div class="gallery-overlay">
+                        <h3>Waste Reduction</h3>
+                        <p>Reduce, reuse, recycle — every bit helps</p>
+                    </div>
+                </a>
+
+                <!-- Gallery Item 4 - Student 4's Content Page -->
+                <a href="content_ST4.html" class="gallery-item">
+                    <img src="images/topic-food.jpg" alt="Local organic vegetables and sustainable farming">
+                    <div class="gallery-overlay">
+                        <h3>Sustainable Food</h3>
+                        <p>Eating responsibly for the planet</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER - Section-->
+    <footer>
+        <div class="footer-content">
+            <!-- About Section -->
+            <div class="footer-section">
+                <h3>Climate Action Now</h3>
+                <p>A student-led website promoting SDG 13: Climate Action. Built as part of the Web Design and Development coursework at the University of Westminster.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="ais.html">Impact Simulator</a>
+                <a href="feedback.html">Feedback</a>
+                <a href="team.html">Team</a>
+                <a href="sitemap.html">Sitemap</a>
+            </div>
+
+            <!-- Page Editor & Validation Links -->
+            <div class="footer-section">
+                <h3>Page Info</h3>
+                <a href="pageEditor_ST1.html" target="_blank">Page Editor (Student 1)</a>
+                <a href="validation_ST1.html" target="_blank">Validation Report</a>
+                <p>Student 1 — [Your Name Here]</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Climate Action Now. All Rights Reserved. | University of Westminster</p>
+        </div>
+    </footer>
+
+</body>
+</html>
